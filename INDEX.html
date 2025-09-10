@@ -1,0 +1,295 @@
+<!DOCTYPE html
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nombre de tu Empresa</title>
+    <!-- Tailwind CSS para un diseño moderno y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos personalizados y para el carrusel */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .carousel-container {
+            position: relative;
+            overflow: hidden;
+        }
+        .carousel-slide {
+            display: none;
+            transition: opacity 0.7s ease-in-out;
+        }
+        .carousel-slide.active {
+            display: block;
+        }
+        .carousel-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+        }
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .dot.active {
+            background-color: white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- =========== Encabezado y Logo =========== -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Espacio para el Logo con Marco -->
+            <div class="border-4 border-gray-800 p-2 rounded-md">
+                <a href="#" class="text-2xl font-bold text-gray-800">
+                    <!-- <img> -->
+                    TEPACHOLTEPETL
+                </a>
+            </div>
+            <!-- Menú de Navegación (Opcional) -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#producto" class="text-gray-600 hover:text-blue-600 transition">Producto</a>
+                <a href="#empresa" class="text-gray-600 hover:text-blue-600 transition">Empresa</a>
+                <a href="#proceso" class="text-gray-600 hover:text-blue-600 transition">Proceso</a>
+                <a href="#mision-vision" class="text-gray-600 hover:text-blue-600 transition">Misión y Visión</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+       
+        <!-- =========== Sección del Producto =========== -->
+        <section id="producto" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">¿QUIÉNES SOMOS?</h2>
+                <p class="max-w-3xl mx-auto text-gray-600 text-lg">
+                    Somos el corazón creativo detrás de Tepacholtepetl, un proyecto nacido de la pasión por la transformación y la profunda conciencia de nuestro impacto ambiental. Nos dedicamos a insuflar nueva vida a las modestas tapas de botella, rescatándolas del desecho para convertirlas en accesorios únicos y llenos de carácter. En Tepacholtepetl, creemos firmemente en el poder del upcycling y la reutilización como caminos esenciales hacia un futuro más sostenible. Con dedicación e imaginación, tejemos historias a través de cada pieza, ofreciendo expresiones artísticas que todos pueden.
+                </p>
+            </div>
+        </section>
+
+<!-- =========== Carrusel de Imágenes =========== -->
+<section id="carousel" class="bg-gray-900">
+  <div class="carousel-container w-full h-[60vh] max-h-[700px] mx-auto">
+    <!-- Imagen 1 -->
+    <div class="carousel-slide active">
+      <img src="imagen1.jpg" alt="Producto 1" class="w-full h-full object-cover">
+    </div>
+    <!-- Imagen 2 -->
+    <div class="carousel-slide">
+      <img src="imagen2.jpg" alt="Producto 2" class="w-full h-full object-cover">
+    </div>
+    <!-- Imagen 3 -->
+    <div class="carousel-slide">
+      <img src="imagen3.jpg" alt="Producto 3" class="w-full h-full object-cover">
+    </div>
+    <!-- Imagen 4 -->
+    <div class="carousel-slide">
+      <img src="imagen4.jpg" alt="Producto 4" class="w-full h-full object-cover">
+    </div>
+    <!-- Imagen 5 -->
+    <div class="carousel-slide">
+      <img src="imagen5.jpg" alt="Producto 5" class="w-full h-full object-cover">
+    </div>
+    <!-- Imagen 6 -->
+    <div class="carousel-slide">
+      <img src="imagen6.jpg" alt="Producto 6" class="w-full h-full object-cover">
+    </div>
+
+    <!-- Puntos de navegación -->
+    <div class="carousel-dots"></div>
+  </div>
+</section>
+
+
+
+        <!-- =========== Sección de Enfoque de la Empresa =========== -->
+        <section id="empresa" class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold">Enfoque de la Empresa</h2>
+                    <p class="max-w-3xl mx-auto text-gray-600 mt-4 text-lg">
+                                            </p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <!-- Paso 1 -->
+                    <div class="p-6">
+                        <div class="text-4xl font-bold text-blue-600 mb-4">1</div>
+                        <h3 class="text-xl font-semibold mb-2">Ambiental</h3>
+                        <p class="text-gray-600"> Ofrecer una segunda oportunidad al reciclaje del plástico, reduciendo la cantidad de residuos que contaminan el medio ambiente y promoviendo la conciencia sobre la importancia de la reutilización.</p>
+                    </div>
+                    <!-- Paso 2 -->
+                    <div class="p-6">
+                        <div class="text-4xl font-bold text-blue-600 mb-4">2</div>
+                        <h3 class="text-xl font-semibold mb-2">Creativo y Cultural</h3>
+                        <p class="text-gray-600">Fomentar la expresión artística y la identidad mexicana a través de la creación de bisutería y accesorios únicos y originales, inspirados en la riqueza cultural del país.</p>
+                    </div>
+                    <!-- Paso 3 -->
+                    <div class="p-6">
+                        <div class="text-4xl font-bold text-blue-600 mb-4">3</div>
+                        <h3 class="text-xl font-semibold mb-2">Fase de Entrega</h3>
+                        <p class="text-gray-600">Describe el tercer y último paso del proceso aquí.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- =========== Sección del Proceso =========== -->
+<section id="proceso" class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold">Proceso</h2>
+            <p class="max-w-3xl mx-auto text-gray-600 mt-4 text-lg">
+                Aquí puedes enlistar los puntos más importantes de tu producto o servicio.
+            </p>
+        </div>
+        
+        <!-- Inicia la lista con viñetas -->
+        <div class="max-w-3xl mx-auto">
+            <ul class="space-y-5 text-lg text-gray-700">
+                <!-- Viñeta 1 -->
+                <li class="flex items-start">
+                    <span class="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center mr-4 mt-1 flex-shrink-0">&#10003;</span>
+                    <span>
+                        Nuestra técnica de solución se centra en la reutilización creativa y artesanal de tapas de botellas de plástico y metal para transformarlas en aretes únicos y atractivos. Este enfoque aborda la problemática de la contaminación por residuos plásticos a través de un proceso que añade valor estético y funcional a un material de desecho.
+                    </span>
+                </li>
+
+                <!-- Viñeta 2 -->
+                <li class="flex items-start">
+                    <span class="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center mr-4 mt-1 flex-shrink-0">&#10003;</span>
+                    <span>
+                        Los pasos clave de nuestra técnica de solución incluyen: Recolección y Clasificación: Establecemos un sistema para la recolección de tapas de botellas, ya sea a través de campañas de concientización, colaboraciones con negocios locales (restaurantes, bares, etc.), o la participación de la comunidad. Una vez recolectadas, las tapas se clasifican por material (plástico, metal), tamaño y color para facilitar su posterior selección y diseño.                   
+		 </span>
+                </li>
+                <!-- Viñeta 3 -->
+                <li class="flex items-start">
+                    <span class="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center mr-4 mt-1 flex-shrink-0">&#10003;</span>
+                    <span>
+                        Limpieza y Preparación: Las tapas recolectadas se someten a un proceso de limpieza exhaustivo para eliminar cualquier residuo o impureza. Dependiendo del diseño deseado, algunas tapas pueden requerir una preparación adicional, como lijado suave para mejorar la adherencia de pinturas o barnices, o la eliminación de bordes afilados para garantizar la seguridad del usuario.                    </span>
+               
+ <!-- Viñeta 4 -->
+                <li class="flex items-start">
+                    <span class="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center mr-4 mt-1 flex-shrink-0">&#10003;</span>
+                    <span>
+                        Diseño y Creación: Esta es la etapa central de la técnica. Se exploran diversas posibilidades de diseño para los aretes, aprovechando la variedad de colores y formas de las tapas. Las técnicas de creación pueden incluir: Ensamblaje directo: Unir varias tapas mediante pegamento resistente, alambre fino, o pequeños conectores metálicos para formar figuras o patrones.                    </span>
+ <!-- Viñeta 5 -->
+                <li class="flex items-start">
+                    <span class="bg-blue-600 text-white rounded-full w-6 h-6 flex items-center justify-center mr-4 mt-1 flex-shrink-0">&#10003;</span>
+                    <span>
+                        Transformación con pintura y acabados: Aplicar pintura acrílica, esmalte de uñas u otras técnicas de coloración para crear diseños personalizados sobre la superficie de las tapas. Se pueden añadir detalles con marcadores permanentes o pequeños adhesivos. Finalmente, se aplica un barniz protector para asegurar la durabilidad del diseño.                    </span>
+
+            </ul>
+        </div>
+        <!-- Termina la lista -->
+
+    </div>
+</section>                </p>
+            </div>
+        </section>
+        <!-- =========== Sección de Misión y Visión =========== -->
+        <section id="mision-vision" class="py-16 md:py-24 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-4">Misión</h3>
+                        <p class="text-gray-600 text-lg">
+                            Nos dedicamos a transformar residuos plásticos en accesorios únicos, ofreciendo aretes artesanales elaborados con tapas recicladas, que promuevan la conciencia ecológica, el emprendimiento juvenil y el consumo responsable en nuestra comunidad.                        </p>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-4">Visión</h3>
+                        <p class="text-gray-600 text-lg">
+                            Tepacholtepetl es un faro de innovación sostenible en el mundo de la joyería. Su visión central es transformar los desechos plásticos, específicamente tapas y botellas, en piezas de belleza única y significativa, demostrando que la conciencia ambiental y el estilo personal pueden coexistir armoniosamente dedicando técnicas innovadoras, busca resaltar la textura, el color y la forma inherentes de estos materiales, convirtiéndolos en elementos estéticos sorprendentes.                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+     <!-- =========== Pie de Página =========== -->
+<footer class="bg-gray-800 text-white">
+  <div class="container mx-auto px-6 py-10">
+    <div class="text-center">
+      <h3 class="text-xl font-semibold mb-6">Equipo de Trabajo</h3>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 text-gray-300">
+        <div>
+          <p class="font-bold">Corona Oliva Fátima Valentina</p>
+          <p>IGEM</p>
+                  </div>
+        <div>
+          <p class="font-bold">Corona Oliva Fátima Valeria</p>
+          <p>IGEM</p>
+                  </div>
+	<div>
+          <p class="font-bold">Garcia Pineda Esperanza</p>
+          <p>IGEM</p>
+          
+        </div>
+
+        <div>
+          <p class="font-bold">Ángeles Fernández Carlos Alberto</p>
+          <p>ITICs</p>
+          <p>Universidad XYZ</p>
+        </div>
+        <div>
+          <p class="font-bold">Jiménez Pérez Jesús Alberto</p>
+          <p>ITICs</p>
+          <p>Instituto Tecnologico de Alvaro Obregon </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    <script>
+        // Lógica para el carrusel de imágenes
+        document.addEventListener('DOMContentLoaded', function () {
+            const slides = document.querySelectorAll('.carousel-slide');
+            const dotsContainer = document.querySelector('.carousel-dots');
+            let currentSlide = 0;
+            const slideInterval = 5000; // Cambia de imagen cada 5 segundos
+
+            // Crear puntos de navegación
+            slides.forEach((_, index) => {
+                const dot = document.createElement('div');
+                dot.classList.add('dot');
+                if (index === 0) dot.classList.add('active');
+                dot.addEventListener('click', () => {
+                    goToSlide(index);
+                });
+                dotsContainer.appendChild(dot);
+            });
+
+            const dots = document.querySelectorAll('.dot');
+
+            function goToSlide(n) {
+                slides[currentSlide].classList.remove('active');
+                dots[currentSlide].classList.remove('active');
+                currentSlide = (n + slides.length) % slides.length;
+                slides[currentSlide].classList.add('active');
+                dots[currentSlide].classList.add('active');
+            }
+
+            function nextSlide() {
+                goToSlide(currentSlide + 1);
+            }
+
+            // Iniciar el carrusel automático
+            setInterval(nextSlide, slideInterval);
+        });
+    </script>
+
+</body>
+</html>
